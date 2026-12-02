@@ -1,0 +1,26 @@
+{
+  "name": "meridian-frontend",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vue-tsc -b && vite build",
+    "preview": "vite preview --host 127.0.0.1"
+  },
+  "dependencies": {
+    "@vitejs/plugin-vue": "5.2.4",
+    "axios": "1.21.1",
+    "lightweight-charts": "5.0.7",
+    "lucide-vue-next": "0.468.0",
+    "vue": "3.5.46",
+    "vite": "6.4.6"
+  },
+  "devDependencies": {
+    "typescript": "~5.7.2",
+    "vue-tsc": "3.3.14",
+    "tailwindcss": "3.4.17",
+    "postcss": "8.5.33",
+    "autoprefixer": "10.4.20"
+  }
+}
